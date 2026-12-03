@@ -68,6 +68,7 @@ paths:
             enum:
               - BLSP
               - SBBP
+              - SZU
               - MBC
               - OeBB
               - RhB
@@ -182,6 +183,7 @@ paths:
             enum:
               - BLSP
               - SBBP
+              - SZU
               - MBC
               - OeBB
               - RhB
@@ -298,6 +300,7 @@ paths:
             enum:
               - BLSP
               - SBBP
+              - SZU
               - MBC
               - OeBB
               - RhB
@@ -430,6 +433,7 @@ paths:
             enum:
               - BLSP
               - SBBP
+              - SZU
               - MBC
               - OeBB
               - RhB
@@ -545,6 +549,7 @@ paths:
             enum:
               - BLSP
               - SBBP
+              - SZU
               - MBC
               - OeBB
               - RhB
@@ -659,6 +664,7 @@ paths:
             enum:
               - BLSP
               - SBBP
+              - SZU
               - MBC
               - OeBB
               - RhB
