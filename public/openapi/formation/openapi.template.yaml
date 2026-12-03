@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  version: 2.0.1
+  version: 2.0.2
   title: Train formation service
   description: This service provides information about train formations. Simply put, train formations
     represent a sequence of coaches that travel at a given date for a given rail company through a sequence
