@@ -23,7 +23,8 @@
     "ojp-sdk": "0.22.5",
     "ojp-shared-types": "0.1.8",
     "swagger-ui-dist": "5.32.2",
-    "js-yaml": "4.1.1"
+    "js-yaml": "4.1.1",
+    "xml-formatter": "3.7.0"
   },
   "devDependencies": {
     "@angular/build": "^21.2.7",
